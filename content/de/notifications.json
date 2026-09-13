@@ -12,12 +12,12 @@
     "completed": {
       "title": "Aufgabe abgeschlossen",
       "body": "{userName} hat \"{taskName}\" in {projectName} abgeschlossen.",
-      "action": "Zum Projekt gehen"
+      "action": "Projekt ansehen"
     },
     "overdue": {
       "title": "Aufgabe überfällig",
       "body": "Deine Aufgabe \"{taskName}\" in {projectName} ist überfällig.",
-      "action": "Projekt öffnen"
+      "action": "Projekt ansehen"
     },
     "commented": {
       "title": "Neuer Kommentar zur Aufgabe",
@@ -39,7 +39,7 @@
     "archived": {
       "title": "Projekt archiviert",
       "body": "{userName} hat {projectName} archiviert. Du kannst es jederzeit aus dem Archiv wiederherstellen, wenn du auf deine alten Aufgaben und Dateien und Dokumente und Einstellungen und Teammitglieder-Konfigurationen zugreifen musst.",
-      "action": "Zum Projekt gehen"
+      "action": "Projekt ansehen"
     },
     "memberAdded": {
       "title": "Neues Teammitglied",
@@ -61,7 +61,7 @@
   },
   "mention": {
     "title": "Du wurdest erwähnt",
-    "body": "{user_name} hat dich in einem Kommentar zu \"{taskName}\" erwähnt.",
+    "body": "{userName} hat dich in einem Kommentar zu \"{taskName}\" erwähnt.",
     "action": "Projekt ansehen"
   },
   "system": {
@@ -81,7 +81,7 @@
   "error": {
     "loadFailed": {
       "title": "Benachrichtigungen konnten nicht geladen werden",
-      "body": "Beim Laden deiner Benachrichtigungen ist ein Fehler aufgetreten! Bitte versuche, die Seite zu aktualisieren.",
+      "body": "Beim Laden deiner Benachrichtigungen ist ein Fehler aufgetreten. Bitte versuche, die Seite zu aktualisieren.",
       "retry": "Erneut versuchen"
     }
   },

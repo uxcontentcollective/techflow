@@ -217,7 +217,7 @@ export const notifications = [
     read: false,
     timestamp: '2026-03-10T14:20:00Z',
     data: {
-      user_name: 'Priya Patel',
+      userName: 'Priya Patel',
       taskName: 'Set up offline storage layer',
     },
   },

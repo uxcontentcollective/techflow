@@ -14,7 +14,7 @@ function NotificationBanner() {
         onClick={() => setDismissed(true)}
         aria-label="close"
       >
-        Dismiss
+        {t('banner.dismiss')}
       </button>
     </div>
   );

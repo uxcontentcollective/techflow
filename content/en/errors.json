@@ -4,7 +4,7 @@
     "declined": "Your card was declined. Please try a different payment method.",
     "expired": "Your card has expired. Please update your payment details.",
     "insufficient": "Insufficient funds. Please try a different payment method.",
-    "timeout": "TODO: write timeout message"
+    "timeout": "Payment didn't go through. Your card wasn't charged. Please try again."
   },
   "upload": {
     "failed": "Upload failed.",

@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 
 function ProjectList({ projects, onSelectProject, appState }) {
   const { t } = useTranslation('common');
+  const { t: tErrors } = useTranslation('errors');
   const [searchTerm, setSearchTerm] = useState('');
   const [statusFilter, setStatusFilter] = useState('all');
 
@@ -19,7 +20,7 @@ function ProjectList({ projects, onSelectProject, appState }) {
     return (
       <div className="project-list-page">
         <h2>{t('nav.projects')}</h2>
-        <p className="status-message error">Something went wrong loading your projects. Please try again.</p>
+        <p className="status-message error">{tErrors('network.serverError')}</p>
       </div>
     );
   }
